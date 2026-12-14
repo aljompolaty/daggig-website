@@ -95,7 +95,7 @@
     "footer.contact": "Contact",
     "footer.addr": "Sudan — Khartoum — Africa Street",
     "footer.rights": "Daggig Trading & Investment Co. Ltd. All rights reserved.",
-    "footer.credits": "Photos: Unsplash"
+    "footer.credits": "Photo credits: Unsplash & Wikimedia Commons"
   };
 
   var META = {
